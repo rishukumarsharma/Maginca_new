@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aclonica&family=Figtree:wght@300..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="/slick/slick.css" />
+  <link rel="stylesheet" type="text/css" href="/slick/slick-theme.css" />
+  <link rel="stylesheet" href="style.css">
+  <title>Magical India Vacations</title>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark px-3">
+      <!-- Logo -->
+      <a class="navbar-brand d-lg-none" href="#">
+        <img src="/Image/magical logo.png" alt="Magical India Vacations" height="40">
+      </a>
+
+      <!-- Hamburger button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <img src="/Image/icons/menu.png" alt="">
+      </button>
+
+      <!-- Main Navbar -->
+      <div class="collapse navbar-collapse justify-content-between" id="mainNavbar">
+        <!-- Left section -->
+        <div class="d-flex align-items-center text-white flex-column flex-lg-row">
+          <div class="d-flex align-items-center mb-2 mb-lg-0 me-lg-4">
+            <i class="fa-brands fa-whatsapp me-2"></i>
+            <span>+91 9999 999 999</span>
+          </div>
+          <i class="fa-solid fa-magnifying-glass me-3"></i>
+          <span>EN</span>
+        </div>
+
+        <!-- Center nav items -->
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">DESTINATIONS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">EXPERIENCES</a>
+          </li>
+          <li class="nav-item d-none d-lg-block mx-3">
+            <a class="navbar-brand" href="#">
+              <img src="/Image/magical logo.png" alt="Magical India Vacations" height="40">
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">PLANNER QUIZ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">TOUR BY INTERESTS</a>
+          </li>
+        </ul>
+
+        <!-- Right section -->
+        <div class="d-flex align-items-center flex-column flex-lg-row">
+          <a href="#" class="btn btn-new mb-2 mb-lg-0 me-lg-2">Enquire Now</a>
+        </div>
+        <button class="menu-bar" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu"
+          aria-controls="offcanvasMenu">
+          <!-- <span class="navbar-toggler-icon"></span> -->
+          <img src="/Image/icons/menu.png" alt="">
+        </button>
+      </div>
+    </nav>
+
+
+    <!-- Offcanvas Menu -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasMenuLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container-fluid">
+        <div class="row ">
+          <div class="col-md-12 col-lg-7">
+            <div class="hero-text d-flex align-items-end justify-content-start">
+              <h1 class="text-white">
+                <p>LIFELONG</p>
+                <p><span id="word">EXPERIANCES</span></p>
+                <p>IN INDIA</p>
+              </h1>
+            </div>
+          </div>
+          <div class="col-md-12 col-lg-5 hero-slider">
+            <div class="slider multiple-items d-flex align-items-end justify-content-center">
+
+              <div class="item">
+                <div class="card custom-card">
+                  <div class="card-body">
+
+                    <div class="badge bodyXS">KNOW OUR INDIA</div>
+                    <h5 class="d_text mt-3">Golden Triangle</h5>
+
+                    <div class="text-secondary g20_text caps">Delhi, Agra, Jaipur</div>
+
+                    <div class="cardImage mt-2">
+                      <img src="/Image/cards/Tajmahal.png" alt="Golden Triangle">
+                    </div>
+
+                    <div class="d-flex gap-2 mt-3">
+                      <a href="#" class="btn_secondary flex-fill">Explore</a>
+                      <a href="#" class="btn_primary flex-fill">Book Now</a>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="item">
+                <div class="card custom-card">
+                  <div class="card-body">
+
+                    <div class="badge bodyXS">KNOW OUR INDIA</div>
+                    <h5 class="d_text mt-3">Golden Triangle</h5>
+
+                    <div class="text-secondary g20_text caps">Delhi, Agra, Jaipur</div>
+
+                    <div class="cardImage mt-2">
+                      <img src="/Image/cards/Tajmahal.png" alt="Golden Triangle">
+                    </div>
+
+                    <div class="d-flex gap-2 mt-3">
+                      <a href="#" class="btn_secondary flex-fill">Explore</a>
+                      <a href="#" class="btn_primary flex-fill">Book Now</a>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="item">
+                <div class="card custom-card">
+                  <div class="card-body">
+
+                    <div class="badge bodyXS">KNOW OUR INDIA</div>
+                    <h5 class="d_text mt-3">Golden Triangle</h5>
+
+                    <div class="text-secondary g20_text caps">Delhi, Agra, Jaipur</div>
+
+                    <div class="cardImage mt-2">
+                      <img src="/Image/cards/Tajmahal.png" alt="Golden Triangle">
+                    </div>
+
+                    <div class="d-flex gap-2 mt-3">
+                      <a href="#" class="btn_secondary flex-fill">Explore</a>
+                      <a href="#" class="btn_primary flex-fill">Book Now</a>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <section class="interests mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-9">
+          <h4 class="flex-fill">Let's start with your interests</h4>
+        </div>
+        <div class="col-md-3 text-end">
+          <a class="btn_secondary" href="#">View all</a>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="thumnails">
+            <div class="bottomTitle">
+              <h5 class="text-white">Wild Tour</h5>
+            </div>
+            <div class="overlay"></div>
+            <div class="cardImage mt-2">
+              <img src="/Image/cards/wild elephant.png" alt="Golden Triangle">
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="thumnails">
+            <div class="bottomTitle">
+              <h5 class="text-white">Luxury</h5>
+            </div>
+            <div class="overlay"></div>
+            <div class="cardImage mt-2">
+              <img src="/Image/cards/luxury.png" alt="Golden Triangle">
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="thumnails">
+            <div class="bottomTitle">
+              <h5 class="text-white">Spiritual</h5>
+            </div>
+            <div class="overlay"></div>
+            <div class="cardImage mt-2">
+              <img src="/Image/cards/spiritual.png" alt="Golden Triangle">
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="thumnails">
+            <div class="bottomTitle">
+              <h5 class="text-white">Adventure</h5>
+            </div>
+            <div class="overlay"></div>
+            <div class="cardImage mt-2">
+              <img src="/Image/cards/adventure.png" alt="Golden Triangle">
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="thumnails">
+            <div class="bottomTitle">
+              <h5 class="text-white">Family</h5>
+            </div>
+            <div class="overlay"></div>
+            <div class="cardImage mt-2">
+              <img src="/Image/cards/family.png" alt="Golden Triangle">
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="thumnails">
+            <div class="bottomTitle">
+              <h5 class="text-white">Honeymoon</h5>
+            </div>
+            <div class="overlay"></div>
+            <div class="cardImage mt-2">
+              <img src="/Image/cards/honeymoon.png" alt="Golden Triangle">
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="categorySlider mt-5">
+        <div class="row">
+          <div class="col-md-12">
+            <h4>Season is calling</h4>
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="summer-tab" data-bs-toggle="tab" data-bs-target="#summer-tab-pane"
+                  type="button" role="tab" aria-controls="summer-tab-pane" aria-selected="true">Summer</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="mansoon-tab" data-bs-toggle="tab" data-bs-target="#mansoon-tab-pane"
+                  type="button" role="tab" aria-controls="mansoon-tab-pane" aria-selected="false">Mansoon</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="winter-tab" data-bs-toggle="tab" data-bs-target="#winter-tab-pane"
+                  type="button" role="tab" aria-controls="winter-tab-pane" aria-selected="false">Winter</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="spring-tab" data-bs-toggle="tab" data-bs-target="#spring-tab-pane"
+                  type="button" role="tab" aria-controls="spring-tab-pane" aria-selected="false">Spring</button>
+              </li>
+            </ul>
+
+            <div class="tab-content" id="myTabContent">
+
+              <div class="tab-pane fade show active" id="summer-tab-pane" role="tabpanel" aria-labelledby="summer-tab"
+                tabindex="0">
+
+                <div class="slider categories-slide d-flex align-items-end justify-content-center">
+
+                  <div class="item">
+                    <div class="card custom-card">
+                      <div class="card-body">
+
+                        <div class="badge bodyXS">KNOW OUR INDIA</div>
+                        <h5 class="d_text mt-3">Golden Triangle</h5>
+
+                        <div class="text-secondary g20_text caps">Delhi, Agra, Jaipur</div>
+
+                        <div class="cardImage mt-2">
+                          <img src="/Image/cards/Tajmahal.png" alt="Golden Triangle">
+                        </div>
+
+                        <div class="d-flex gap-2 mt-3">
+                          <a href="#" class="btn_secondary flex-fill">Explore</a>
+                          <a href="#" class="btn_primary flex-fill">Book Now</a>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="item">
+                    <div class="card custom-card">
+                      <div class="card-body">
+
+                        <div class="badge bodyXS">KNOW OUR INDIA</div>
+                        <h5 class="d_text mt-3">Golden Triangle</h5>
+
+                        <div class="text-secondary g20_text caps">Delhi, Agra, Jaipur</div>
+
+                        <div class="cardImage mt-2">
+                          <img src="/Image/cards/Tajmahal.png" alt="Golden Triangle">
+                        </div>
+
+                        <div class="d-flex gap-2 mt-3">
+                          <a href="#" class="btn_secondary flex-fill">Explore</a>
+                          <a href="#" class="btn_primary flex-fill">Book Now</a>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="item">
+                    <div class="card custom-card">
+                      <div class="card-body">
+
+                        <div class="badge bodyXS">KNOW OUR INDIA</div>
+                        <h5 class="d_text mt-3">Golden Triangle</h5>
+
+                        <div class="text-secondary g20_text caps">Delhi, Agra, Jaipur</div>
+
+                        <div class="cardImage mt-2">
+                          <img src="/Image/cards/Tajmahal.png" alt="Golden Triangle">
+                        </div>
+
+                        <div class="d-flex gap-2 mt-3">
+                          <a href="#" class="btn_secondary flex-fill">Explore</a>
+                          <a href="#" class="btn_primary flex-fill">Book Now</a>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="item">
+                    <div class="card custom-card">
+                      <div class="card-body">
+
+                        <div class="badge bodyXS">KNOW OUR INDIA</div>
+                        <h5 class="d_text mt-3">Golden Triangle</h5>
+
+                        <div class="text-secondary g20_text caps">Delhi, Agra, Jaipur</div>
+
+                        <div class="cardImage mt-2">
+                          <img src="/Image/cards/Tajmahal.png" alt="Golden Triangle">
+                        </div>
+
+                        <div class="d-flex gap-2 mt-3">
+                          <a href="#" class="btn_secondary flex-fill">Explore</a>
+                          <a href="#" class="btn_primary flex-fill">Book Now</a>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="item">
+                    <div class="card custom-card">
+                      <div class="card-body">
+
+                        <div class="badge bodyXS">KNOW OUR INDIA</div>
+                        <h5 class="d_text mt-3">Golden Triangle</h5>
+
+                        <div class="text-secondary g20_text caps">Delhi, Agra, Jaipur</div>
+
+                        <div class="cardImage mt-2">
+                          <img src="/Image/cards/Tajmahal.png" alt="Golden Triangle">
+                        </div>
+
+                        <div class="d-flex gap-2 mt-3">
+                          <a href="#" class="btn_secondary flex-fill">Explore</a>
+                          <a href="#" class="btn_primary flex-fill">Book Now</a>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="tab-pane fade" id="mansoon-tab-pane" role="tabpanel" aria-labelledby="mansoon-tab"
+                tabindex="0">
+
+                asfbasduf aiufgodsu fzdgdfghj
+
+              </div>
+
+              <div class="tab-pane fade" id="winter-tab-pane" role="tabpanel" aria-labelledby="winter-tab" tabindex="0">
+
+                asfbasduf aiufgodsu f
+
+              </div>
+
+              <div class="tab-pane fade" id="spring-tab-pane" role="tabpanel" aria-labelledby="spring-tab" tabindex="0">
+
+                asfbasduf aiufgodsu f
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="container-fluid festival-section my-5">
+    <div class="row h-100">
+      <!-- Left Column: Festival List -->
+      <div class="col-md-6 col-sm-6 festival-list d-flex flex-column justify-content-center">
+        <h5><span class="section-tag">Travel India in Festivals</span></h5>
+        <ul id="festivalMenu" class="p-0">
+          <li class="active" data-festival="holi">→ Holi</li>
+          <li data-festival="diwali">Diwali</li>
+          <li data-festival="ganesh">Ganesh Chaturthi</li>
+          <li data-festival="dussehra">Dussehra</li>
+          <li data-festival="krishna">Krishna Janmashtami</li>
+        </ul>
+        <div class="view-all-wrapper">
+          <button class="view-all">View All</button>
+        </div>
+      </div>
+
+      <!-- Right Column: Festival Image & Text -->
+      <div class="col-md-6 col-sm-6 p-0 position-relative festival-image">
+        <img id="festivalImage" src="/Image/holi.png" alt="Festival Image" class="w-100 h-100">
+        <div class="image-text">
+          <h3 id="festivalTitle">Celebrate Holi in Indian Style</h3>
+          <p id="festivalLocation">Vrindavan & Mathura, Uttar Pradesh</p>
+          <p id="festivalDuration">5 Nights • 6 Days</p>
+          <button class="btn book-btn">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="about-section container py-5">
+    <div class="row align-items-center mb-5">
+      <!-- Left side: Heading + Subtext -->
+      <div class="col-lg-8">
+        <h2 class="about-heading">
+          THE REST OF YOUR<br>
+          “<span>HAPPILY EVER AFTER</span>”<br>
+          STARTS WITH US
+        </h2>
+        <p class="about-subtext text-center fw-500">
+          1-min quiz to suggest the best tours based on travel style, budget & season.
+        </p>
+      </div>
+
+      <!-- Right side: Circular Button -->
+      <div class="col-lg-4 text-center">
+        <img src="/Image/plantrip.png" alt="">
+      </div>
+    </div>
+
+    <div class="row align-items-center">
+      <!-- Logo & About text -->
+      <div class="col-lg-8 d-flex flex-column">
+        <div class="about-logo mb-3">
+          <img src="/Image/magical logo.png" alt="Magical India Vacations" class="logo-img">
+        </div>
+        <p>
+          <strong>At Magical India Tour</strong>, travel has always been more than a passion—it’s a way of life.
+          From a young age, I was captivated by diverse cultures, traditions, and landscapes. This passion
+          led me to a career in tourism, not just to explore but to help others experience the magic of India.
+          With a deep love for my homeland, I am dedicated to curating unforgettable journeys that showcase
+          the beauty and richness of Incredible India to the world.
+        </p>
+        <a href="#" class="learn-more text-start">Learn more about us <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <!-- Stats -->
+      <div class="col-lg-4 stats text-center">
+        <div class="stat-item">
+          <h4>20+</h4>
+          <p>Years of Expertise</p>
+        </div>
+        <div class="stat-item">
+          <h4>500+</h4>
+          <p>Ready Itineraries</p>
+        </div>
+        <div class="stat-item">
+          <h4>2.5 K</h4>
+          <p>Customer served for</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="why-choose-us">
+    <div class="container">
+      <h2>Why Choose Us?</h2>
+      <p>
+        Because you're not just booking a tour - you're unlocking stories, traditions,
+        and moments that only true insiders can offer. Let us take you beyond the guidebooks
+        and into the heart of Incredible India.
+      </p>
+
+      <div class="video-gallery row">
+        <div class="video-card">
+          <video muted loop preload="none" poster="/Image/video/video-2.mp4">
+            <source src="/Image/video/video-2.mp4" type="video/mp4">
+          </video>
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-card">
+          <video muted loop preload="none" poster="/Image/video/video-3.mp4">
+            <source src="/Image/video/video-3.mp4" type="video/mp4">
+          </video>
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-card">
+          <video muted loop preload="none" poster="/Image/video/video-4.mp4">
+            <source src="/Image/video/video-4.mp4" type="video/mp4">
+          </video>
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-card">
+          <video muted loop preload="none" poster="/Image/video/video-5.mp4">
+            <source src="/Image/video/video-5.mp4" type="video/mp4">
+          </video>
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-card">
+          <video muted loop preload="none" poster="/Images/video/video-6.mp4">
+            <source src="/Image/video/video-6.mp4" type="video/mp4">
+          </video>
+          <div class="play-icon">▶</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div id="myCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1500">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6 text-content">
+              <h2>Where Every Interest Becomes an Adventure.</h2>
+            </div>
+            <div class="col-md-6 text-center">
+              <p>Whether you're seeking the thrill of wildlife safaris, the indulgence of luxury escapes, a memorable
+                family vacation, a romantic honeymoon getaway, a soulful spiritual retreat, or an adrenaline-filled
+                adventure, we have something designed just for you.</p>
+            </div>
+            <div class="best-season text-end mt-5">
+              <p>Best for <span>Spring</span></p>
+              <small>Itineraries for 10 Nights</small><br>
+              <button class="btn-learn">Learn More</button>
+            </div>
+            <div class="image-content text-center">
+              <img src="/Image/education-tour.png" alt="India Educational Trip">
+            </div>
+          </div>
+        </div>
+        <div class="carousel-caption d-none d-md-block">
+          <h1>Educational Tour Of India</h1>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="container ">
+          <div class="row align-items-center">
+            <div class="col-md-6 text-content">
+              <h2>Where Every Interest Becomes an Adventure.</h2>
+            </div>
+            <div class="col-md-6 text-center">
+              <p>Whether you're seeking the thrill of wildlife safaris, the indulgence of luxury escapes, a memorable
+                family vacation, a romantic honeymoon getaway, a soulful spiritual retreat, or an adrenaline-filled
+                adventure, we have something designed just for you.</p>
+            </div>
+            <div class="best-season text-end mt-5">
+              <p>Best for <span>Spring</span></p>
+              <small>Itineraries for 10 Nights</small><br>
+              <button class="btn-learn">Learn More</button>
+            </div>
+            <div class="image-content text-center">
+              <img src="/Image/budget-tour.png" alt="India Educational Trip">
+            </div>
+          </div>
+        </div>
+        <div class="carousel-caption d-none d-md-block ">
+          <h1>Budget Tour of India</h1>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6 text-content">
+              <h2>Where Every Interest Becomes an Adventure.</h2>
+            </div>
+            <div class="col-md-6 text-center">
+              <p>Whether you're seeking the thrill of wildlife safaris, the indulgence of luxury escapes, a memorable
+                family vacation, a romantic honeymoon getaway, a soulful spiritual retreat, or an adrenaline-filled
+                adventure, we have something designed just for you.</p>
+            </div>
+            <div class="best-season text-end mt-5">
+              <p>Best for <span>Spring</span></p>
+              <small>Itineraries for 10 Nights</small><br>
+              <button class="btn-learn">Learn More</button>
+            </div>
+            <div class="image-content text-center">
+              <img src="/Image/knowyourindia.png" alt="Know Our India">
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-caption d-none d-md-block">
+          <h1>Know Our India</h1>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6 text-content">
+              <h2>Where Every Interest Becomes an Adventure.</h2>
+            </div>
+            <div class="col-md-6 text-center">
+              <p>Whether you're seeking the thrill of wildlife safaris, the indulgence of luxury escapes, a memorable
+                family vacation, a romantic honeymoon getaway, a soulful spiritual retreat, or an adrenaline-filled
+                adventure, we have something designed just for you.</p>
+            </div>
+            <div class="best-season text-end mt-5">
+              <p>Best for <span>Spring</span></p>
+              <small>Itineraries for 10 Nights</small><br>
+              <button class="btn-learn">Learn More</button>
+            </div>
+            <div class="image-content text-center">
+              <img src="/Image/ancient-tour.png" alt="India Educational Trip">
+            </div>
+          </div>
+        </div>
+        <div class="carousel-caption d-none d-md-block mt-5">
+          <h1>Ancient Tour of India</h1>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Custom Prev Button -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <img src="/Image/icons/Arrow left.png" alt="Previous">
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+    <!-- Custom Next Button -->
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <img src="/Image/icons/Arrow right.png" alt="Next">
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <section class="popular-packages py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Popular Packages</h2>
+
+      <!-- Filter buttons -->
+      <div class="mb-4">
+        <button class="btn tab-dark me-2"><i class="fa-solid fa-check"></i>All</button>
+        <button class="btn tab-light me-2">Mountain</button>
+        <button class="btn tab-light me-2">Beaches</button>
+        <button class="btn tab-light me-2">Monuments</button>
+        <button class="btn tab-light">Safari</button>
+      </div>
+
+      <!-- Carousel -->
+      <div id="packagesCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+        <div class="carousel-inner">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row g-3">
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="package-card p-2">
+                  <h5 class="fw-bold">Golden Triangle</h5>
+                  <p class="text-muted small mb-1">Delhi, Agra, Jaipur</p>
+                  <div class="image-wrapper">
+                    <span class="days-badge">06 Days / 05 Nights</span>
+                    <img src="/Image/tajmahal.png" alt="Golden Triangle" class="img-fluid">
+                    <div class="price-overlay">Starting at <span>$1200</span></div>
+                  </div>
+                  <div class="card-body text-center">
+                    <p class="small text-secondary mt-2">September – April</p>
+                    <button class="btn btn_primary w-100">Book Now</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="package-card p-2">
+                  <h5 class="fw-bold">Golden Triangle</h5>
+                  <p class="text-muted small mb-1">Delhi, Agra, Jaipur</p>
+                  <div class="image-wrapper">
+                    <span class="days-badge">06 Days / 05 Nights</span>
+                    <img src="/Image/tajmahal.png" alt="Golden Triangle" class="img-fluid">
+                    <div class="price-overlay">Starting at <span>$1200</span></div>
+                  </div>
+                  <div class="card-body text-center">
+                    <p class="small text-secondary mt-2">September – April</p>
+                    <button class="btn btn_primary w-100">Book Now</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="package-card p-2">
+                  <h5 class="fw-bold">Golden Triangle</h5>
+                  <p class="text-muted small mb-1">Delhi, Agra, Jaipur</p>
+                  <div class="image-wrapper">
+                    <span class="days-badge">06 Days / 05 Nights</span>
+                    <img src="/Image/tajmahal.png" alt="Golden Triangle" class="img-fluid">
+                    <div class="price-overlay">Starting at <span>$1200</span></div>
+                  </div>
+                  <div class="card-body text-center">
+                    <p class="small text-secondary mt-2">September – April</p>
+                    <button class="btn btn_primary w-100">Book Now</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="package-card p-2">
+                  <h5 class="fw-bold">Golden Triangle</h5>
+                  <p class="text-muted small mb-1">Delhi, Agra, Jaipur</p>
+                  <div class="image-wrapper">
+                    <span class="days-badge">06 Days / 05 Nights</span>
+                    <img src="/Image/tajmahal.png" alt="Golden Triangle" class="img-fluid">
+                    <div class="price-overlay">Starting at <span>$1200</span></div>
+                  </div>
+                  <div class="card-body text-center">
+                    <p class="small text-secondary mt-2">September – April</p>
+                    <button class="btn btn_primary w-100">Book Now</button>
+                  </div>
+                </div>
+              </div>
+              <!-- Repeat more cards here for slide -->
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row g-3">
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="package-card p-2">
+                  <h5 class="fw-bold">Golden Triangle</h5>
+                  <p class="text-muted small mb-1">Delhi, Agra, Jaipur</p>
+                  <div class="image-wrapper">
+                    <span class="days-badge">06 Days / 05 Nights</span>
+                    <img src="/Image/tajmahal.png" alt="Golden Triangle" class="img-fluid">
+                    <div class="price-overlay">Starting at <span>$1200</span></div>
+                  </div>
+                  <div class="card-body text-center">
+                    <p class="small text-secondary mt-2">September – April</p>
+                    <button class="btn btn_primary w-100">Book Now</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="package-card p-2">
+                  <h5 class="fw-bold">Golden Triangle</h5>
+                  <p class="text-muted small mb-1">Delhi, Agra, Jaipur</p>
+                  <div class="image-wrapper">
+                    <span class="days-badge">06 Days / 05 Nights</span>
+                    <img src="/Image/tajmahal.png" alt="Golden Triangle" class="img-fluid">
+                    <div class="price-overlay">Starting at <span>$1200</span></div>
+                  </div>
+                  <div class="card-body text-center">
+                    <p class="small text-secondary mt-2">September – April</p>
+                    <button class="btn btn_primary w-100">Book Now</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="package-card p-2">
+                  <h5 class="fw-bold">Golden Triangle</h5>
+                  <p class="text-muted small mb-1">Delhi, Agra, Jaipur</p>
+                  <div class="image-wrapper">
+                    <span class="days-badge">06 Days / 05 Nights</span>
+                    <img src="/Image/tajmahal.png" alt="Golden Triangle" class="img-fluid">
+                    <div class="price-overlay">Starting at <span>$1200</span></div>
+                  </div>
+                  <div class="card-body text-center">
+                    <p class="small text-secondary mt-2">September – April</p>
+                    <button class="btn btn_primary w-100">Book Now</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="package-card p-2">
+                  <h5 class="fw-bold">Golden Triangle</h5>
+                  <p class="text-muted small mb-1">Delhi, Agra, Jaipur</p>
+                  <div class="image-wrapper">
+                    <span class="days-badge">06 Days / 05 Nights</span>
+                    <img src="/Image/tajmahal.png" alt="Golden Triangle" class="img-fluid">
+                    <div class="price-overlay">Starting at <span>$1200</span></div>
+                  </div>
+                  <div class="card-body text-center">
+                    <p class="small text-secondary mt-2">September – April</p>
+                    <button class="btn btn_primary w-100">Book Now</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Custom Arrows -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#packagesCarousel" data-bs-slide="prev">
+          <img src="/Image/icons/Arrow left.png" alt="Prev" class="arrow-btn">
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#packagesCarousel" data-bs-slide="next">
+          <img src="/Image/icons/Arrow right.png" alt="Next" class="arrow-btn">
+        </button>
+
+      </div>
+    </div>
+  </section>
+  <section class="testimonial-section" id="testimonials">
+      <div class="container">
+        <!-- Header Section -->
+        <div class="row mb-5">
+          <div class="col-lg-6">
+            <div class="section-tag mb-5">TESTIMONIAL</div>
+            <h1 class="main-heading loading">
+              What Our Travelers<br />Are Saying
+            </h1>
+          </div>
+          <div class="col-lg-6 d-flex align-items-end">
+            <p class="description-text loading">
+              We craft unforgettable journeys across India with care and local
+              expertise. From custom plans to personal support, your experience
+              is our passion.
+            </p>
+          </div>
+          <!-- Testimonial Content -->
+
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <img
+              src="/Image/more.png"
+              alt="Peacock in natural habitat"
+              class="testimonial-image loading"
+            />
+          </div>
+          <div class="col-lg-8">
+            <div class="ps-lg-4">
+              <div class="quote-mark loading">"</div>
+              <p class="testimonial-text loading">
+                Our trip to Himachal was absolutely amazing! The planning,
+                accommodations, and local experiences were all top-notch. The
+                team was responsive and supportive throughout. Everything felt
+                smooth and stress-free. We explored hidden gems we'd never find
+                on our own. Highly recommended for anyone looking to discover
+                India in a special way!
+              </p>
+
+              <div class="customer-info loading">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100&q=80"
+                  alt="Ajay Sharma"
+                  class="customer-avatar"
+                />
+                <div>
+                  <p class="customer-name">Ajay Sharma</p>
+                  <p class="customer-time">2 days ago</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination Dots -->
+        <div class="pagination-dots">
+          <div class="dot active"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
+    </section>
+    <!-- Travel Blog Section -->
+    <section class="travel-blog-section" id="blog">
+      <div class="travel-section">
+        <div class="section-header">
+          <h1 class="section-title loading">
+            Read the latest from<br />our travel tales!
+          </h1>
+          <a href="#" class="view-all-link">View All</a>
+        </div>
+
+        <div class="cards-container">
+          <div class="cards-wrapper" id="cardsWrapper">
+            <div class="travel-card card-humayun loading">
+              <div class="share-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Humayun Tomb, New Delhi</h3>
+                <p class="card-date">10 February, 2025</p>
+                <p class="card-description">
+                  Humayun's Tomb in Delhi is a stunning Mughal-era monument,
+                  known for its Persian-style architecture, lush gardens, and
+                  historical grandeur.
+                </p>
+                <a href="#" class="continue-reading">
+                  Continue Reading <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="travel-card card-kolkata loading">
+              <div class="share-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Magical Kolkata</h3>
+                <p class="card-date">10 February, 2025</p>
+                <p class="card-description">
+                  Mumbai evenings are a magical blend of city lights. As the sun
+                  sets over Marine Drive, locals and travelers gather to enjoy
+                  the cool air and scenic views.
+                </p>
+                <a href="#" class="continue-reading">
+                  Continue Reading <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="travel-card card-delhi loading">
+              <div class="share-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Magical Mumbai</h3>
+                <p class="card-date">10 February, 2025</p>
+                <p class="card-description">
+                  Mumbai evenings are a magical blend of city lights. As the sun
+                  sets over Marine Drive, locals and travelers gather to enjoy
+                  the cool air and scenic views.
+                </p>
+                <a href="#" class="continue-reading">
+                  Continue Reading <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="travel-card card-lucknow loading">
+              <div class="share-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Magical Mumbai</h3>
+                <p class="card-date">10 February, 2025</p>
+                <p class="card-description">
+                  Mumbai evenings are a magical blend of city lights. As the sun
+                  sets over Marine Drive, locals and travelers gather to enjoy
+                  the cool air and scenic views.
+                </p>
+                <a href="#" class="continue-reading">
+                  Continue Reading <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="travel-card card-gorakhpur loading">
+              <div class="share-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Magical Mumbai</h3>
+                <p class="card-date">10 February, 2025</p>
+                <p class="card-description">
+                  Mumbai evenings are a magical blend of city lights. As the sun
+                  sets over Marine Drive, locals and travelers gather to enjoy
+                  the cool air and scenic views.
+                </p>
+                <a href="#" class="continue-reading">
+                  Continue Reading <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="travel-card card-gurgaon loading">
+              <div class="share-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Rajasthan Royal Heritage</h3>
+                <p class="card-date">8 February, 2025</p>
+                <p class="card-description">
+                  Experience the royal grandeur of Rajasthan with its
+                  magnificent palaces, vibrant culture, and desert landscapes
+                  that tell tales of ancient kingdoms.
+                </p>
+                <a href="#" class="continue-reading">
+                  Continue Reading <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="travel-card card-noida loading">
+              <div class="share-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Kerala Backwater Bliss</h3>
+                <p class="card-date">5 February, 2025</p>
+                <p class="card-description">
+                  Drift through the serene backwaters of Kerala on traditional
+                  houseboats, surrounded by lush greenery and the gentle sounds
+                  of nature.
+                </p>
+                <a href="#" class="continue-reading">
+                  Continue Reading <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="navigation-controls">
+          <button class="nav-btn" id="prevBtn">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="nav-btn" id="nextBtn">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section" id="contact">
+      <div class="footer-content">
+        <div class="container">
+          <!-- Newsletter Section -->
+          <div class="newsletter-section">
+            <h2 class="loading">Receive Inspiration In Your Inbox</h2>
+            <div class="row justify-content-center">
+              <div class="col-lg-10 col-xl-8">
+                <form id="newsletterForm" class="loading">
+                  <div class="row g-3">
+                    <div class="col-md-4 col-sm-6">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="First Name"
+                        name="firstName"
+                        required
+                      />
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="Last Name"
+                        name="lastName"
+                        required
+                      />
+                    </div>
+                    <div class="col-md-4 col-sm-12">
+                      <input
+                        type="email"
+                        class="form-control"
+                        placeholder="Email"
+                        name="email"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="emailConsent"
+                      required
+                    />
+                    <label class="form-check-label" for="emailConsent">
+                      I'm happy to receive emails from Magical India Travels
+                    </label>
+                  </div>
+                  <button type="submit" class="submit-btn">Submit</button>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destinations Section -->
+          <div class="destinations-section" id="destinations">
+            <h3 class="loading">DESTINATIONS</h3>
+            <div class="destination-links">
+              <a href="#ladakh" class="loading">Ladakh</a>
+              <a href="#lakshyadeep" class="loading">Lakshyadeep</a>
+              <a href="#kashmir" class="loading">Kashmir</a>
+              <a href="#andaman" class="loading">Andaman & Nicobar Island</a>
+              <a href="#uttrakhand" class="loading">Uttrakhand</a>
+            </div>
+          </div>
+
+          <!-- Contact Section -->
+          <div class="contact-section">
+            <div class="row align-items-center">
+              <div class="col-md-6 col-lg-5">
+                <div class="logo-container">
+                  <img
+                    src="/Image/magical logo.png"
+                    alt="Magical India Travels Logo"
+                    class="loading"
+                  />
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-7">
+                <div class="contact-info loading">
+                  <p><strong>IND:</strong> +91 2350983099</p>
+                  <p><strong>Email:</strong> enquiry@gmail.com</p>
+                  <p>
+                    <strong>Address:</strong><br />
+                    Dwarka Mor, Near Lal Farm,<br />
+                    New Delhi 110059
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Bottom -->
+          <div class="footer-bottom">
+            <div class="copyright">
+              <p>&copy; 2025, All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+              <a href="#privacy">Privacy Policy</a>
+              <a href="#terms">Terms & Conditions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  <script type="text/javascript" src="/js/jquery-1.11.0.min.js"></script>
+  <script type="text/javascript" src="/js/jquery-migrate-1.2.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous">
+    </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+  <script type="text/javascript" src="/slick/slick.css"></script>
+  <script type="text/javascript" src="/slick/slick.min.js"></script>
+  <script src="/js/script.js"></script>
+
+</body>
+
+</html>
